@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+
+</head>
+
+<body>
+    <h1>
+        <a href="#">Northcoders Surgery: Complaints</a>
+        <a href="tel:03330509138">0333 050 9138</a>
+    </h1>
+
+    <div>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./team.html">Team</a></li>
+            <li><a href="./patient-info.html">Patient Information</a></li>
+            <li><a href="./well-being.html">Well-being Centre</a></li>
+            <li><a href="./complaints.html">Complaints Form</a></li>
+        </ul>
+    </div>
+
+    <label for="site-search">Search...</label>
+    <input type="search" id="site-search" name="search" aria-label="Search through site content">
+    <button>Search</button>
+
+    <form>
+        <label for="name">Name: </label>
+        <input type="text" name="name" required />
+            <br />
+        <label for="patientNumber">Patient Number: </label>
+        <input type="number" name="patientNumber" required/>
+            <br />
+        <label for="contactInfo">Contact Information: </label>
+        <input type="text" name="contactInformation" required/>
+            <br />
+        <label for="categorySelect">Complaint Category: </label>
+        <select name="complaint">
+            <option value="">choose an option</option>
+            <option value="appointments">Appointments</option>
+            <option value="medicalCare">Medical Care</option>
+            <option value="communication">Communication</option>
+            <option value="others">Others</option>
+        </select>
+            <br />
+        <label for="complaintInfo">Complaint Information: </label>
+        <textarea name="complaintInfo" required></textarea>
+            <br />
+        <input type="submit" value="Submit"/>
+    </form>
+</body>
+</html>
